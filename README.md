@@ -5,8 +5,8 @@ My personal Claude Code skills, kept in git so they can be shared across machine
 ## Setup on a new machine
 
 ```bash
-git clone <this-repo-url> ~/work/Agents
-~/work/Agents/install.sh
+git clone <this-repo-url> ~/work/Agents/jr-skills
+~/work/Agents/jr-skills/install.sh
 ```
 
 `install.sh` symlinks each folder in `skills/` into `~/.claude/skills/`. Because they're symlinks, a `git pull` updates the skills immediately. Start a new Claude Code session to pick up newly added skills.
