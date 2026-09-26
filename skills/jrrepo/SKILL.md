@@ -15,11 +15,11 @@ echo "${JRREPO_PATH:-$HOME/Documents/jrrepo}"
 
 Below, `$KB` means that resolved absolute path. Always use the absolute path in tool calls.
 
-If `$KB` doesn't exist, tell the user and ask whether to create it there or use a different location. To change the location, they set `JRREPO_PATH`, either in the `env` block of `~/.claude/settings.json` or in their shell profile. If they confirm creating it, make `$KB/entries/`, an `$KB/INDEX.md` containing just a `# jrrepo index` heading, and an `$KB/README.md` that describes the layout below.
+If `$KB` doesn't exist, tell the user and ask whether to create it there or use a different location. To change the location, they set `JRREPO_PATH`, either in the `env` block of `~/.claude/settings.json` or in their shell profile. If they confirm creating it, make `$KB/entries/`, an `$KB/INDEX.md` containing just a `# jrrepo index` heading, and an `$KB/AGENTS.md` that describes the layout below.
 
 ## Layout
 
-The conventions are in `$KB/README.md`. Read it if you need the exact entry or index format. Summary:
+The conventions are in `$KB/AGENTS.md`. Read it if you need the exact entry or index format. Summary:
 
 - `INDEX.md` is the catalog, one line per entry, grouped by `## <category>`.
 - `entries/<category>/<slug>.md` holds one topic per file, with YAML frontmatter (`title`, `category`, `tags`, `summary`, `created`, `updated`) and a `## Log` section at the end.
@@ -37,7 +37,7 @@ The conventions are in `$KB/README.md`. Read it if you need the exact entry or i
 2. **For a new topic:**
    - Choose a category. Reuse an existing category from `INDEX.md` when one fits. Otherwise make a short, lowercase, hyphenated one (for example `tools`, `projects`, `people`, `how-to`, `decisions`, `reference`).
    - Choose a short, lowercase, hyphenated slug that says what the topic is.
-   - Write `$KB/entries/<category>/<slug>.md` in the entry format from README.md. Use today's date for `created` and `updated`.
+   - Write `$KB/entries/<category>/<slug>.md` in the entry format from AGENTS.md. Use today's date for `created` and `updated`.
 3. **Write for later retrieval:**
    - `summary`: one specific sentence saying what the entry answers.
    - `tags`: 3–8 lowercase keywords, including synonyms and related terms someone might search for.
